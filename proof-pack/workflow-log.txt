@@ -1,0 +1,3 @@
+﻿[2026-04-29 00:04:51] run.bat invoked
+Web page opened.
+[2026-04-29 00:04:51] index.html exists: True

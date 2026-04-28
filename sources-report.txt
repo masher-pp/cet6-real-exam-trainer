@@ -1,0 +1,50 @@
+Real Exam Source Report
+
+Purpose:
+- This file records verifiable source evidence for imported CET-6 real exam packs.
+- Keep this report concise and synchronized with meta.sources in your JSON pack.
+
+Current status:
+- No built-in pack is shipped by default.
+- Old open-source rewritten materials are deprecated and no longer accepted by validator.
+
+Recommended entry format:
+1) Source ID: src-listening-2024-06-set1
+   Module: listening
+   Year: 2024
+   Exam Date: 2024-06
+   Paper: 第一套
+   Provider: [fill actual provider]
+   Evidence: [fill verifiable evidence, e.g., publication/page/official notice]
+   Copyright Status: authorized
+   URL: [optional]
+
+2) Source ID: src-writing-2024-06-set1
+   Module: writing
+   Year: 2024
+   Exam Date: 2024-06
+   Paper: 第一套
+   Provider: [fill actual provider]
+   Evidence: [fill verifiable evidence]
+   Copyright Status: authorized
+   URL: [optional]
+
+3) Source ID: src-reading-2024-06-set1
+   Module: reading
+   Year: 2024
+   Exam Date: 2024-06
+   Paper: 第一套
+   Provider: [fill actual provider]
+   Evidence: [fill verifiable evidence]
+   Copyright Status: authorized
+   URL: [optional]
+
+4) Source ID: src-translation-2024-06-set1
+   Module: translation
+   Year: 2024
+   Exam Date: 2024-06
+   Paper: 第一套
+   Provider: [fill actual provider]
+   Evidence: [fill verifiable evidence]
+   Copyright Status: authorized
+   URL: [optional]
